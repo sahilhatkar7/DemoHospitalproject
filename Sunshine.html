@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunshine hospital</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+}
+
+/* Top Header */
+.top-header{
+    background:#ffffff;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.logo h1{
+    color:#0f4c81;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+.contact{
+    text-align:right;
+}
+
+.contact h3{
+    color:#0f4c81;
+    font-size:18px;
+}
+
+.contact p{
+    color:#555;
+    font-size:14px;
+}
+
+/* Navigation */
+nav{
+    background:#0f4c81;
+    padding:14px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+
+/* Hero Banner */
+.hero{
+    background:linear-gradient(rgba(88, 152, 208, 0.75), rgba(196, 209, 221, 0.75)),
+    url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+    height:280px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+@media(max-width:768px){
+    .top-header{
+        flex-direction:column;
+        text-align:center;
+        gap:15px;
+        padding:20px;
+    }
+
+    .contact{
+        text-align:center;
+    }
+
+    nav{
+        padding:15px 20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero h2{
+        font-size:30px;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f9fd;
+    color:#333;
+}
+
+/* Main Section */
+.healthcare{
+    padding:70px 8%;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    margin-bottom:70px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    font-size:48px;
+    color:#0f4c81;
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.hero-text p{
+    font-size:18px;
+    color:#555;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0f4c81;
+    color:white;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#0c3d68;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Facilities */
+.section-title{
+    text-align:center;
+    font-size:36px;
+    color:#0f4c81;
+    margin-bottom:40px;
+}
+
+.facility-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-bottom:70px;
+}
+
+.card{
+    background:white;
+    padding:30px 25px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:70px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#0f4c81;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#555;
+    line-height:1.6;
+}
+
+/* Doctors */
+.doctors{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.doctors img{
+    width:45%;
+    border-radius:18px;
+}
+
+.doctor-info h3{
+    font-size:34px;
+    color:#0f4c81;
+    margin-bottom:20px;
+}
+
+.doctor-info ul{
+    list-style:none;
+}
+
+.doctor-info li{
+    margin:14px 0;
+    font-size:18px;
+    color:#444;
+}
+
+.doctor-info li::before{
+    content:'✔';
+    color:#16a34a;
+    margin-right:12px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+    .hero,
+    .doctors{
+        flex-direction:column;
+    }
+
+    .hero-text h2{
+        font-size:34px;
+    }
+
+    .doctors img{
+        width:100%;
+    }
+}
+
+.hospital-announcement{
+    padding:40px 8%;
+}
+
+.announcement-box{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:#ffffff;
+    border-left:6px solid #0f4c81;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.announcement-box img{
+    width:80px;
+    height:80px;
+}
+
+.tag{
+    display:inline-block;
+    background:#e0f2fe;
+    color:#0f4c81;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.announcement-text h3{
+    color:#0f4c81;
+    font-size:28px;
+    margin-bottom:12px;
+}
+
+.announcement-text p{
+    color:#555;
+    line-height:1.7;
+    margin-bottom:18px;
+}
+
+.learn-btn{
+    display:inline-block;
+    background:#0f4c81;
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.learn-btn:hover{
+    background:#0c3d68;
+}
+
+@media(max-width:768px){
+    .announcement-box{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+.location-details{
+    width:100%;
+    max-width:700px;
+    margin:40px auto;
+    background:#ffffff;
+    border:1px solid #dbe7f2;
+    border-radius:16px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+.location-details summary{
+    list-style:none;
+    cursor:pointer;
+    padding:18px 22px;
+    font-size:18px;
+    font-weight:600;
+    color:#0f4c81;
+    background:#f0f7fd;
+    transition:0.3s;
+}
+
+.location-details summary:hover{
+    background:#e2f0fb;
+}
+
+.location-details summary::-webkit-details-marker{
+    display:none;
+}
+
+.location-content{
+    padding:22px;
+    color:#444;
+    line-height:1.7;
+}
+
+.location-content h4{
+    color:#0f4c81;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#0f4c81;
+    color:#fff;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.map-btn:hover{
+    background:#0c3d68;
+}
+
+.hospital-footer{
+    background:#0f4c81;
+    color:white;
+    margin-top:50px;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
+    padding:50px 8%;
+}
+
+.footer-about h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.footer-about p{
+    line-height:1.7;
+    color:#dbeafe;
+}
+
+.footer-contact h3,
+.footer-links h3{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.footer-contact p{
+    margin:10px 0;
+    color:#dbeafe;
+}
+
+.footer-links a{
+    display:block;
+    color:#dbeafe;
+    text-decoration:none;
+    margin:10px 0;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#ffffff;
+    padding-left:5px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.2);
+    text-align:center;
+    padding:18px;
+    font-size:15px;
+    color:#dbeafe;
+}
+
+@media(max-width:768px){
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+    <main>
+   <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="https://img.icons8.com/color/96/medical-doctor.png" alt="Hospital Logo">
+            <div>
+                <h1>Sunshine Hospital</h1>
+                <p>Advanced Care • Trusted Doctors • 24/7 Emergency</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Emergency: +91 98765 43210</h3>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Sunshine.html">Home</a></li>
+            <li><a href="abouts.html">About</a></li>
+            <li><a href="doctor.html">Doctors</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <hr>
+
+   <section class="healthcare">
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-text">
+            <h2>Healthcare for Good Today. Tomorrow. Always.</h2>
+            <p>
+                At Sunshine Hospital, we provide compassionate medical care,
+                advanced treatment facilities, and experienced healthcare
+                professionals dedicated to your well-being.
+            </p>
+            <a href="appointment.html" class="btn">Book an Appointment</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Hospital">
+        </div>
+    </div>
+
+    <!-- Facilities -->
+    <h2 class="section-title">Our Facilities</h2>
+
+    <div class="facility-grid">
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/doctor-male.png" alt="Doctors">
+            <h3>Experienced Doctors</h3>
+            <p>Highly qualified specialists with years of clinical experience.</p>
+        </div>
+
+        <div class="card">
+            <img src="data:image/jpeg;base64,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" alt="Insurance">
+            <h3>Insurance Support</h3>
+            <p>Cashless treatment with major insurance providers.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/hospital-room.png" alt="Rooms">
+            <h3>Comfortable Rooms</h3>
+            <p>Clean, hygienic, and well-maintained patient rooms.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/surgery.png" alt="Operation Theatre">
+            <h3>Modern Operation Theatre</h3>
+            <p>Advanced surgical facilities with strict sterilization standards.</p>
+        </div>
+    </div>
+
+    <!-- Doctors -->
+    <div class="doctors">
+        <img src="ChatGPT Image Aug 7, 2026, 11_12_03 AM.png" alt="Doctors Team">
+
+        <div class="doctor-info">
+            <h3>About Our Doctors</h3>
+            <ul>
+                <li>Highly experienced and certified medical professionals</li>
+                <li>Dedicated and caring nursing staff</li>
+                <li>24/7 emergency medical support</li>
+                <li>Patient-focused treatment and compassionate care</li>
+                <li>Continuous medical education and advanced healthcare practices</li>
+            </ul>
+        </div>
+    </div>
+
+</section>
+    <hr>
+    
+    <aside class="hospital-announcement">
+    <div class="announcement-box">
+        <img src="https://img.icons8.com/color/96/hospital-3.png" alt="Hospital Logo">
+
+        <div class="announcement-text">
+            <span class="tag">Upcoming Branch</span>
+            <h3>New Sunshine Hospital</h3>
+            <p>
+                We are pleased to announce that our new hospital branch will be
+                inaugurated on <strong>4 May 2026</strong>. The new facility will
+                include advanced medical equipment, experienced doctors,
+                emergency services, and modern patient care.
+            </p>
+
+            <a href="abouts.html" class="learn-btn">Learn More</a>
+        </div>
+    </div>
+</aside>
+<details class="location-details">
+    <summary>📍 Click to view the location of our new hospital</summary>
+
+    <div class="location-content">
+        <h4>New Sunshine Hospital</h4>
+        <p><strong>Address:</strong></p>
+        <p>Near Rankala Stand,<br>Kolhapur, Maharashtra, India</p>
+
+        <a href="https://maps.google.com" target="_blank" class="map-btn">
+            View on Google Maps
+        </a>
+    </div>
+</details>
+
+   <footer class="hospital-footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Sunshine Hospital</h2>
+            <p>Providing quality healthcare with compassion, advanced medical facilities, and experienced doctors for a healthier tomorrow.</p>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 Kolhapur, Maharashtra</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ sunshine@gmail.com</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Doctors</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sunshine Hospital, Kolhapur. All Rights Reserved.</p>
+    </div>
+</footer>
+    </main>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+}
+
+/* Top Header */
+.top-header{
+    background:#ffffff;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.logo h1{
+    color:#0f4c81;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+.contact{
+    text-align:right;
+}
+
+.contact h3{
+    color:#0f4c81;
+    font-size:18px;
+}
+
+.contact p{
+    color:#555;
+    font-size:14px;
+}
+
+/* Navigation */
+nav{
+    background:#0f4c81;
+    padding:14px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+.contact-info{
+    text-align: center;
+}
+
+/* Contact Section */
+
+.contact-section {
+    padding: 70px 8%;
+    background: #f4f9ff;
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 38px;
+    color: #0b5ed7;
+    margin-bottom: 12px;
+}
+
+.contact-section .subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+/* Contact Info Card */
+
+.contact-info {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.contact-info h3 {
+    color: #0b5ed7;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e6edf5;
+}
+
+.contact-info p:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.contact-info strong {
+    color: #222;
+}
+
+/* Map Card */
+
+.contact-map {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    display: block;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 50px 5%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section h2 {
+        font-size: 30px;
+    }
+
+    .contact-info {
+        padding: 25px;
+    }
+
+    .contact-map iframe {
+        min-height: 300px;
+    }
+}
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="https://img.icons8.com/color/96/medical-doctor.png" alt="Hospital Logo">
+            <div>
+                <h1>CPR Hospital</h1>
+                <p>Advanced Care • Trusted Doctors • 24/7 Emergency</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Emergency: +91 98765 43210</h3>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Sunshine.html">Home</a></li>
+            <li><a href="abouts.html">About</a></li>
+            <li><a href="doctor.html">Doctors</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact">
+  <h2 >Contact Us</h2>
+
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <h3>Sunshine Hospital</h3>
+      <p><strong>Address:</strong> Near Rankala Stand, Kolhapur, Maharashtra</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> sunshine@gmail.com</p>
+      <p><strong>Emergency:</strong> 24/7 Available</p>
+    </div>
+
+    <div class="contact-map">
+      <iframe
+        src="https://www.google.com/maps?q=Kolhapur&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;"
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+  </main>
+</body>
+</html>

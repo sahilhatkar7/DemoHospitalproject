@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+}
+
+/* Top Header */
+.top-header{
+    background:#ffffff;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.logo h1{
+    color:#0f4c81;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+.contact{
+    text-align:right;
+}
+
+.contact h3{
+    color:#0f4c81;
+    font-size:18px;
+}
+
+.contact p{
+    color:#555;
+    font-size:14px;
+}
+
+/* Navigation */
+nav{
+    background:#0f4c81;
+    padding:14px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+
+
+/* Department Section */
+
+.departments-section {
+    padding: 70px 8%;
+    background: #f4f9ff;
+    text-align: center;
+}
+
+.departments-section h2 {
+    font-size: 38px;
+    color: #0b5ed7;
+    margin-bottom: 10px;
+}
+
+.departments-section .subtitle {
+    color: #555;
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.6;
+}
+
+/* Grid Layout */
+
+.departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Card Design */
+
+.department-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.department-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(11, 94, 215, 0.18);
+}
+
+/* Images */
+
+.department-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Content */
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #0b5ed7;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .departments-section {
+        padding: 50px 5%;
+    }
+
+    .departments-section h2 {
+        font-size: 30px;
+    }
+
+    .department-card img {
+        height: 200px;
+    }
+}
+
+
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="https://img.icons8.com/color/96/medical-doctor.png" alt="Hospital Logo">
+            <div>
+                <h1>CPR Hospital</h1>
+                <p>Advanced Care • Trusted Doctors • 24/7 Emergency</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Emergency: +91 98765 43210</h3>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Sunshine.html">Home</a></li>
+            <li><a href="abouts.html">About</a></li>
+            <li><a href="doctor.html">Doctors</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    
+<section class="departments-section">
+    <h2>Our Medical Departments</h2>
+    <p class="subtitle">Expert care across specialized medical departments with experienced doctors and modern facilities.</p>
+
+    <div class="departments-grid">
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=600" alt="Cardiology">
+            <div class="card-content">
+                <h3>Cardiology</h3>
+                <p>Heart disease diagnosis and treatment with advanced cardiac care and monitoring.</p>
+            </div>
+        </div>
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600" alt="Orthopedics">
+            <div class="card-content">
+                <h3>Orthopedics</h3>
+                <p>Bone, joint, and spine treatments including fracture care and rehabilitation.</p>
+            </div>
+        </div>
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600" alt="Neurology">
+            <div class="card-content">
+                <h3>Neurology</h3>
+                <p>Comprehensive brain and nervous system care using advanced diagnostic technology.</p>
+            </div>
+        </div>
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600" alt="Pediatrics">
+            <div class="card-content">
+                <h3>Pediatrics</h3>
+                <p>Complete healthcare services for infants, children, and adolescents.</p>
+            </div>
+        </div>
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600" alt="Gynecology">
+            <div class="card-content">
+                <h3>Gynecology</h3>
+                <p>Women’s health, maternity care, reproductive health, and wellness services.</p>
+            </div>
+        </div>
+
+        <div class="department-card">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600" alt="Emergency Medicine">
+            <div class="card-content">
+                <h3>Emergency Medicine</h3>
+                <p>24/7 emergency and trauma services with rapid response and critical care teams.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+.about-section{
+    padding:80px 8%;
+    background:#f4f9fd;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:24px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+.about-tag{
+    display:inline-block;
+    background:#dbeafe;
+    color:#0f4c81;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.about-content h2{
+    font-size:42px;
+    color:#0f4c81;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:25px;
+    font-size:17px;
+}
+
+.info-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.info-card{
+    background:white;
+    padding:22px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+    border-top:4px solid #0f4c81;
+}
+
+.info-card h3{
+    color:#0f4c81;
+    margin-bottom:12px;
+}
+
+.choose-us{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.choose-us h3{
+    color:#0f4c81;
+    margin-bottom:18px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+
+.feature{
+    background:#f8fbff;
+    padding:14px 16px;
+    border-radius:12px;
+    color:#333;
+    font-weight:500;
+    border-left:4px solid #0f4c81;
+}
+
+@media(max-width:768px){
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+
+    .info-cards,
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .about-content h2{
+        font-size:32px;
+    }
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+}
+
+/* Top Header */
+.top-header{
+    background:#ffffff;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.logo h1{
+    color:#0f4c81;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+.contact{
+    text-align:right;
+}
+
+.contact h3{
+    color:#0f4c81;
+    font-size:18px;
+}
+
+.contact p{
+    color:#555;
+    font-size:14px;
+}
+
+/* Navigation */
+nav{
+    background:#0f4c81;
+    padding:14px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="https://img.icons8.com/color/96/medical-doctor.png" alt="Hospital Logo">
+            <div>
+                <h1>CPR Hospital</h1>
+                <p>Advanced Care • Trusted Doctors • 24/7 Emergency</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Emergency: +91 98765 43210</h3>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Sunshine.html">Home</a></li>
+            <li><a href="abouts.html">About</a></li>
+            <li><a href="doctor.html">Doctors</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<hr>
+    
+   <section class="about-section">
+
+    <div class="about-container">
+
+        <!-- Left Image -->
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" alt="Sunshine Hospital">
+        </div>
+
+        <!-- Right Content -->
+        <div class="about-content">
+            <span class="about-tag">About Us</span>
+            <h2>About Sunshine Hospital</h2>
+
+            <p>
+                Sunshine Hospital was established with the mission of providing
+                affordable, high-quality healthcare services to every patient.
+                Our hospital combines advanced medical technology with compassionate
+                care to ensure the best possible treatment outcomes.
+            </p>
+
+            <!-- Mission & Vision Cards -->
+            <div class="info-cards">
+
+                <div class="info-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To deliver excellent medical care with compassion,
+                        integrity, and a commitment to patient well-being.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Our Vision</h3>
+                    <p>
+                        To become the most trusted healthcare provider in
+                        Maharashtra through innovation and exceptional care.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="choose-us">
+                <h3>Why Choose Us?</h3>
+
+                <div class="features">
+                    <div class="feature">✔ Experienced Specialists</div>
+                    <div class="feature">✔ Advanced Diagnostic Facilities</div>
+                    <div class="feature">✔ 24/7 Emergency Services</div>
+                    <div class="feature">✔ Cashless Insurance Support</div>
+                    <div class="feature">✔ Modern Operation Theatres</div>
+                    <div class="feature">✔ Patient-Centered Care</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</body>
+</html>

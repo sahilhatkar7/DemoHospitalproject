@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+}
+
+/* Top Header */
+.top-header{
+    background:#ffffff;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+}
+
+.logo h1{
+    color:#0f4c81;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#6b7280;
+    font-size:14px;
+}
+
+.contact{
+    text-align:right;
+}
+
+.contact h3{
+    color:#0f4c81;
+    font-size:18px;
+}
+
+.contact p{
+    color:#555;
+    font-size:14px;
+}
+
+/* Navigation */
+nav{
+    background:#0f4c81;
+    padding:14px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+
+
+/* Doctors Section */
+
+.doctors-section {
+    padding: 70px 8%;
+    background: #f4f9ff;
+    text-align: center;
+}
+
+.doctors-section h2 {
+    font-size: 38px;
+    color: #0b5ed7;
+    margin-bottom: 10px;
+}
+
+.doctors-section .subtitle {
+    color: #555;
+    font-size: 17px;
+    max-width: 750px;
+    margin: 0 auto 45px;
+    line-height: 1.7;
+}
+
+/* Grid Layout */
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Doctor Card */
+
+.doctor-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(11, 94, 215, 0.18);
+}
+
+/* Doctor Image */
+
+.doctor-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Doctor Info */
+
+.doctor-info {
+    padding: 24px;
+    text-align: left;
+}
+
+.doctor-info h3 {
+    color: #0b5ed7;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.specialty {
+    display: inline-block;
+    background: #eaf3ff;
+    color: #0b5ed7;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.doctor-info p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Button */
+
+.doctor-info button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 13px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.doctor-info button:hover {
+    background: #084db5;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .doctors-section {
+        padding: 50px 5%;
+    }
+
+    .doctors-section h2 {
+        font-size: 30px;
+    }
+
+    .doctor-card img {
+        height: 260px;
+    }
+}
+
+
+</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+    <header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="https://img.icons8.com/color/96/medical-doctor.png" alt="Hospital Logo">
+            <div>
+                <h1>CPR Hospital</h1>
+                <p>Advanced Care • Trusted Doctors • 24/7 Emergency</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h3>Emergency: +91 98765 43210</h3>
+            <p>Pune, Maharashtra</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="Sunshine.html">Home</a></li>
+            <li><a href="abouts.html">About</a></li>
+            <li><a href="doctor.html">Doctors</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <hr>
+   
+<section class="doctors-section">
+    <h2>Meet Our Specialist Doctors</h2>
+    <p class="subtitle">
+        Our experienced medical professionals are committed to providing
+        compassionate and advanced healthcare for every patient.
+    </p>
+
+    <div class="doctors-grid">
+
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Dr. Rajesh Sharma">
+            <div class="doctor-info">
+                <h3>Dr. Rajesh Sharma</h3>
+                <span class="specialty">Cardiologist</span>
+                <p><strong>Experience:</strong> 15+ Years</p>
+                <p>Specialist in heart disease diagnosis, angioplasty, and preventive cardiac care.</p>
+                <button>Book Appointment</button>
+            </div>
+        </div>
+
+        <div class="doctor-card">
+            <img src="data:image/jpeg;base64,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" alt="Dr. Priya Deshmukh">
+            <div class="doctor-info">
+                <h3>Dr. Priya Deshmukh</h3>
+                <span class="specialty">Gynecologist</span>
+                <p><strong>Experience:</strong> 12+ Years</p>
+                <p>Expert in women’s health, pregnancy care, infertility treatment, and maternity services.</p>
+                <button>Book Appointment</button>
+            </div>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600" alt="Dr. Amit Patil">
+            <div class="doctor-info">
+                <h3>Dr. Amit Patil</h3>
+                <span class="specialty">Orthopedic Surgeon</span>
+                <p><strong>Experience:</strong> 18+ Years</p>
+                <p>Specialized in joint replacement, sports injuries, spine surgery, and fracture management.</p>
+                <button>Book Appointment</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+</main>
+</body>
+</html>
